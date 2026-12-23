@@ -1,0 +1,22 @@
+[project]
+name = "002-shell-server"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Khaled Allam", email = "khaled.allam@harbico.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]>=2.4.1",
+]
+
+[project.scripts]
+002-shell-server = "_002_shell_server:main"
+
+[tool.uv.build-backend]
+module-name = "_002_shell_server"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
