@@ -6,7 +6,7 @@ client = OpenAI(
 )
 
 response = client.chat.completions.create(
-    model="gemma4:12b-it-qat",
+    model="aya-expanse:8b",
     messages=[
     {
         "role": "system",

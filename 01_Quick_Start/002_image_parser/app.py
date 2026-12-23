@@ -50,7 +50,8 @@ for image_file in image_files:
 
     try:
         response = client.chat.completions.create(
-            model="gemma-3-12b-it-qat",
+            # model="gemma-3-12b-it-qat",
+            model="qwen3-vl:2b",
             messages=[
                 {
                     "role": "user",
