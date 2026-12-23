@@ -5,7 +5,7 @@ from openai import OpenAI  # Ensure you have run: pip install openai
 
 # Configuration dictionary
 config = {
-    "base_url": "http://localhost:1234/v1",
+    "base_url": "http://localhost:11434/v1",
     "api_key": "something-doesnt-matter"
 }
 
